@@ -1,0 +1,17 @@
+{
+  "name": "aiarghya1",
+  "owner": { "name": "aiarghya1", "url": "https://github.com/aiarghya1" },
+  "description": "Claude Code skills by aiarghya1",
+  "plugins": [
+    {
+      "name": "worktree-agents",
+      "source": "./",
+      "displayName": "Worktree Agents",
+      "description": "Run headless coding agents detached in isolated git worktrees, then poll, review, and merge their work.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["agents", "background", "git-worktree", "parallel"]
+    }
+  ]
+}

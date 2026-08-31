@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "worktree-agents",
+  "displayName": "Worktree Agents",
+  "version": "0.1.0",
+  "description": "Run headless coding agents detached in isolated git worktrees, then poll, review, and merge their work.",
+  "author": { "name": "aiarghya1", "url": "https://github.com/aiarghya1" },
+  "homepage": "https://github.com/aiarghya1/worktree-agents",
+  "repository": "https://github.com/aiarghya1/worktree-agents",
+  "license": "MIT",
+  "keywords": ["agents", "background", "git-worktree", "parallel", "delegation"]
+}
